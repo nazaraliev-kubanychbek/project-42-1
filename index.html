@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <title>Mebel Geeks</title>
+</head>
+
+<body>
+    <header class="header" id="header">
+        <div class="container header__container">
+            <img src="./img/header/logo.svg" alt="logo" class="header__logo ">
+
+            <nav class="header__nav" id="nav">
+                <button class="burger-close" id="close">
+                    <img src="./img/header/close-icon.svg" alt="">
+                </button>
+                <a href="#intro" class="header__nav__link">About </a>
+                <a href="#projects" class="header__nav__link">Portfolio</a>
+                <a href="#contacts" class="header__nav__link">Contacts</a>
+                <a href="#" class="header__nav__link bnt-black">Login</a>
+            </nav>
+            <div class="burger-btn" id="burger">
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+
+    <main class="main">
+        <section class="intro" id="intro">
+            <div class="container intro__container">
+                <div class="col-6">
+                    <h1 class="intro__title">Interior design that will make you fall in love with your home all over
+                        again!
+                    </h1>
+                    <p class="intro__text">Transform your home with our custom interior design, create a cozy and
+                        stylish space that reflects your uniqueness and inspires every day
+                    </p>
+                    <button class="intro__btn bnt-black">More view</button>
+                </div>
+                <div class="col-6">
+                    <img src="./img/intro/intro.png" alt="" class="intro__img">
+                </div>
+            </div>
+        </section>
+
+        <section class="projets" id="projects">
+            <div class="container projets__container">
+                <h1 class="projets__title1">Projects</h1>
+
+                <hr class="projects__line">
+                <div class="row">
+                    <div class="col-6 projects__col">
+                        <h2 class="projects__title2">Modern style</h2>
+                        <p class="projects__text">A project in which modern design intertwines with functionality,
+                            creating unique interiors that reflect a modern look.</p>
+                        <button class="projects__btn">More view</button>
+                    </div>
+                    <div class="col-6">
+                        <img src="./img/projects/one.png" alt="" class="projects__img">
+                    </div>
+                </div>
+
+                <hr class="projects__line">
+                <div class="row">
+                    <div class="col-6">
+                        <img src="./img/projects/two.png" alt="" class="projects__img">
+                    </div>
+
+                    <div class="col-6 projects__col projects__col-right">
+                        <h2 class="projects__title2">Eclectic Elegance</h2>
+                        <p class="projects__text">Blending different styles in sophisticated harmony to create interiors
+                            that stand out from the crowd.</p>
+                        <button class="projects__btn">More view</button>
+                    </div>
+                </div>
+
+                <hr class="projects__line">
+                <div class="row">
+                    <div class="col-6 projects__col">
+                        <h2 class="projects__title2">Minimalism and Comfort</h2>
+                        <p class="projects__text">Spacious and sophisticated interiors where minimalism is combined with
+                            cosiness to create a calm and functional space.</p>
+                        <button class="projects__btn">More view</button>
+                    </div>
+                    <div class="col-6">
+                        <img src="./img/projects/three.png" alt="" class="projects__img">
+                    </div>
+                </div>
+
+                <a href="#" class="projects__link">See more</a>
+            </div>
+        </section>
+
+        <section class="contacts" id="contacts">
+            <div class="container contacts__container">
+                <div class="row">
+                    <div class="col-6">
+                        <h1 class="contacts__title">Contacts</h1>
+
+                        <form action="#" class="contacts__form">
+                            <input type="text" class="contacts__inp" placeholder="Name">
+                            <input type="email" class="contacts__inp" placeholder="Email">
+                            <input type="tel" class="contacts__inp" placeholder="Phone">
+                            <button class="contacts__btn bnt-black ">Submit</button>
+                        </form>
+                    </div>
+                    <div class="col-6">
+                        <img src="./img/contacts/one.png" alt="" class="contacts__img">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container ">
+            <div class="row__top">
+                <a href="./index.html"><img src="./img/header/logo.svg" alt="" class="footer__logo logo"></a>
+                <nav class="footer__nav">
+                    <a href="#intro" class="footer__nav-link">About </a>
+                    <a href="#projects" class="footer__nav-link">Portfolio</a>
+                    <a href="#contacts" class="footer__nav-link">Services</a>
+                    <a href="" class="footer__nav-link">Contacts</a>
+                </nav>
+
+                <ul class="footer__nav">
+                    <li><a href="tel: +996 555 08 14 03" class="footer__nav-link">+996 555 08 14 03</a></li>
+                    <li><a href="tel: +996 999 08 20 24" class="footer__nav-link">+996 555 08 14 03</a></li>
+                    <li><a href="tel: +996 999 08 20 24" class="footer__nav-link">+996 555 08 14 03</a></li>
+                    <li><a href="emal: iakubov.ruslan.front@gmail.com "
+                            class="footer__nav-link">iakubov.ruslan.front@gmail.com</a></li>
+                </ul>
+
+                <div class="footer__sm">
+                    <div class="footer__sm-card"><img src="./img/footer/socials 2/instagramm/no/instagram.svg" alt="">
+                    </div>
+                    <div class="footer__sm-card"><img src="./img/footer/socials/facebook/no/Vector.svg" alt=""></div>
+                    <div class="footer__sm-card"><img src="./img/footer/socials 3/watsapp/no/Vector.svg" alt=""></div>
+                </div>
+            </div>
+
+            <div class="row__btm">
+                <div class="row__btm__inp">
+                    <p>To receive news, subscribe to the newsletten</p>
+                    <input type="email" placeholder="Email">
+                </div>
+
+                <div class="row__btm__link">
+                    <a href="">Privacy Policy</a>
+                    <a href="">OcOO Design Interior</a>
+                    <a href="">© Copyright 2023</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./main.js"></script>
+</body>
+
+</html>
+<!-- Методология БЭМ(Блок, Элемент и Модификатор) -->
